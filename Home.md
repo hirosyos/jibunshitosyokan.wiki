@@ -1,6 +1,6 @@
 # 企画書
 
-## 企画書
+## 企画書(含む簡易UI設計)
 * https://1drv.ms/p/s!Asjk95sAFfJCjWQQE_aRB5rVJTXW?e=FExtxh
 
 # 要件定義
